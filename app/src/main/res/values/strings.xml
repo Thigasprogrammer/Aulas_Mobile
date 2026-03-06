@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Aula 1</string>
+    <string name="estudos">Iniciar Estudos</string>
+    <string name="aula_1">Aula 1</string>
+    <string name="aula_2">Aula 2</string>
+    <string name="aula_3">Aula 3</string>
+    <string name="thiago">Thiago de Aguiar da Silva</string>
+</resources>
